@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T10:10:46.439Z",
+  "generatedAt": "2026-12-12T10:15:46.291Z",
   "repository": "https://github.com/espectre00/slatedsk-status",
   "components": [
     {
@@ -14,18 +14,18 @@
         "status": "ok",
         "reason": null,
         "code": 200,
-        "ms": 576
+        "ms": 456
       },
       "retry": null,
       "regions": [],
       "firstCheckedAt": "2026-11-02T14:36:36.301Z",
-      "checkedAt": "2026-12-12T10:10:41.910Z",
-      "lastValidAt": "2026-12-12T10:10:41.910Z",
+      "checkedAt": "2026-12-12T10:15:41.977Z",
+      "lastValidAt": "2026-12-12T10:15:41.977Z",
       "lastResult": {
         "status": "operational",
-        "at": "2026-12-12T10:10:41.910Z"
+        "at": "2026-12-12T10:15:41.977Z"
       },
-      "goodRounds": 1327,
+      "goodRounds": 1328,
       "activeIncident": false,
       "recovering": false
     },
@@ -40,18 +40,18 @@
         "status": "ok",
         "reason": null,
         "code": 200,
-        "ms": 631
+        "ms": 502
       },
       "retry": null,
       "regions": [],
       "firstCheckedAt": "2026-11-02T14:36:36.301Z",
-      "checkedAt": "2026-12-12T10:10:41.910Z",
-      "lastValidAt": "2026-12-12T10:10:41.910Z",
+      "checkedAt": "2026-12-12T10:15:41.977Z",
+      "lastValidAt": "2026-12-12T10:15:41.977Z",
       "lastResult": {
         "status": "operational",
-        "at": "2026-12-12T10:10:41.910Z"
+        "at": "2026-12-12T10:15:41.977Z"
       },
-      "goodRounds": 1327,
+      "goodRounds": 1328,
       "activeIncident": false,
       "recovering": false
     },
@@ -66,18 +66,18 @@
         "status": "ok",
         "reason": null,
         "code": 200,
-        "ms": 461
+        "ms": 418
       },
       "retry": null,
       "regions": [],
       "firstCheckedAt": "2026-11-02T14:36:36.301Z",
-      "checkedAt": "2026-12-12T10:10:41.910Z",
-      "lastValidAt": "2026-12-12T10:10:41.910Z",
+      "checkedAt": "2026-12-12T10:15:41.977Z",
+      "lastValidAt": "2026-12-12T10:15:41.977Z",
       "lastResult": {
         "status": "operational",
-        "at": "2026-12-12T10:10:41.910Z"
+        "at": "2026-12-12T10:15:41.977Z"
       },
-      "goodRounds": 377,
+      "goodRounds": 378,
       "activeIncident": false,
       "recovering": false
     },
@@ -92,18 +92,18 @@
         "status": "ok",
         "reason": null,
         "code": 200,
-        "ms": 573
+        "ms": 458
       },
       "retry": null,
       "regions": [],
       "firstCheckedAt": "2026-11-02T14:36:36.301Z",
-      "checkedAt": "2026-12-12T10:10:41.910Z",
-      "lastValidAt": "2026-12-12T10:10:41.910Z",
+      "checkedAt": "2026-12-12T10:15:41.977Z",
+      "lastValidAt": "2026-12-12T10:15:41.977Z",
       "lastResult": {
         "status": "operational",
-        "at": "2026-12-12T10:10:41.910Z"
+        "at": "2026-12-12T10:15:41.977Z"
       },
-      "goodRounds": 1327,
+      "goodRounds": 1328,
       "activeIncident": false,
       "recovering": false
     }
@@ -214,11 +214,6 @@
   ],
   "history": {
     "web": [
-      {
-        "at": "2026-12-12T05:15:44.452Z",
-        "status": "operational",
-        "ms": 421
-      },
       {
         "at": "2026-12-12T05:20:48.310Z",
         "status": "operational",
@@ -513,14 +508,14 @@
         "at": "2026-12-12T10:10:41.910Z",
         "status": "operational",
         "ms": 576
+      },
+      {
+        "at": "2026-12-12T10:15:41.977Z",
+        "status": "operational",
+        "ms": 456
       }
     ],
     "app": [
-      {
-        "at": "2026-12-12T05:15:44.452Z",
-        "status": "operational",
-        "ms": 394
-      },
       {
         "at": "2026-12-12T05:20:48.310Z",
         "status": "operational",
@@ -815,14 +810,14 @@
         "at": "2026-12-12T10:10:41.910Z",
         "status": "operational",
         "ms": 631
+      },
+      {
+        "at": "2026-12-12T10:15:41.977Z",
+        "status": "operational",
+        "ms": 502
       }
     ],
     "api": [
-      {
-        "at": "2026-12-12T05:15:44.452Z",
-        "status": "operational",
-        "ms": 285
-      },
       {
         "at": "2026-12-12T05:20:48.310Z",
         "status": "operational",
@@ -1117,14 +1112,14 @@
         "at": "2026-12-12T10:10:41.910Z",
         "status": "operational",
         "ms": 461
+      },
+      {
+        "at": "2026-12-12T10:15:41.977Z",
+        "status": "operational",
+        "ms": 418
       }
     ],
     "data": [
-      {
-        "at": "2026-12-12T05:15:44.452Z",
-        "status": "operational",
-        "ms": 319
-      },
       {
         "at": "2026-12-12T05:20:48.310Z",
         "status": "operational",
@@ -1419,6 +1414,11 @@
         "at": "2026-12-12T10:10:41.910Z",
         "status": "operational",
         "ms": 573
+      },
+      {
+        "at": "2026-12-12T10:15:41.977Z",
+        "status": "operational",
+        "ms": 458
       }
     ]
   }
